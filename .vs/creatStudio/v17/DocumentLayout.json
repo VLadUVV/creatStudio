@@ -1,0 +1,432 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\userbookingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\userbookingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\studiowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\studiowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\studiodetailswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\studiodetailswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\mainscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\mainscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\adminbookingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\adminbookingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\bookingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\bookingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\adminbookingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\adminbookingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\bookingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\bookingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\studiodetailswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\studiodetailswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\userbookingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\userbookingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\studiowindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\studiowindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\service\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\service\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\registerscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\registerscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\registerscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\registerscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\mainscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\mainscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\loginscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\loginscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\screen\\loginscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\screen\\loginscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\models\\studio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\models\\studio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|c:\\users\\ungef\\desktop\\blockchain\\creatstudio\\creatstudio\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D30D6714-DF11-4D1D-9D2E-C29063B9C72C}|creatStudio\\creatStudio.csproj|solutionrelative:creatstudio\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ungef\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminBookingsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\AdminBookingsWindow.xaml",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\AdminBookingsWindow.xaml",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\AdminBookingsWindow.xaml",
+              "RelativeToolTip": "creatStudio\\screen\\AdminBookingsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-17T17:02:01.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainScreen.xaml",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\MainScreen.xaml",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\MainScreen.xaml",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\MainScreen.xaml",
+              "RelativeToolTip": "creatStudio\\screen\\MainScreen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T23:18:24.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudioDetailsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\StudioDetailsWindow.xaml",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\StudioDetailsWindow.xaml",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\StudioDetailsWindow.xaml",
+              "RelativeToolTip": "creatStudio\\screen\\StudioDetailsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-17T15:52:32.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudioWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\StudioWindow.xaml",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\StudioWindow.xaml",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\StudioWindow.xaml",
+              "RelativeToolTip": "creatStudio\\screen\\StudioWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T23:09:39.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserBookingsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\UserBookingsWindow.xaml",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\UserBookingsWindow.xaml",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\UserBookingsWindow.xaml",
+              "RelativeToolTip": "creatStudio\\screen\\UserBookingsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-17T17:05:42.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookingWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\BookingWindow.xaml",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\BookingWindow.xaml",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\BookingWindow.xaml",
+              "RelativeToolTip": "creatStudio\\screen\\BookingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-17T15:55:36.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\MainWindow.xaml",
+              "RelativeToolTip": "creatStudio\\screen\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T22:54:36.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserBookingsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\UserBookingsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\UserBookingsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\UserBookingsWindow.xaml.cs",
+              "RelativeToolTip": "creatStudio\\screen\\UserBookingsWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:05:56.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudioDetailsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\StudioDetailsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\StudioDetailsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\StudioDetailsWindow.xaml.cs",
+              "RelativeToolTip": "creatStudio\\screen\\StudioDetailsWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:52:58.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\MainWindow.xaml.cs",
+              "RelativeToolTip": "creatStudio\\screen\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T22:55:07.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudioWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\StudioWindow.xaml.cs",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\StudioWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\StudioWindow.xaml.cs",
+              "RelativeToolTip": "creatStudio\\screen\\StudioWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T23:15:46.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminBookingsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\AdminBookingsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\AdminBookingsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\AdminBookingsWindow.xaml.cs",
+              "RelativeToolTip": "creatStudio\\screen\\AdminBookingsWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:02:21.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\BookingWindow.xaml.cs",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\BookingWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\BookingWindow.xaml.cs",
+              "RelativeToolTip": "creatStudio\\screen\\BookingWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:56:02.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\service\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "creatStudio\\service\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\service\\DatabaseService.cs",
+              "RelativeToolTip": "creatStudio\\service\\DatabaseService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T22:45:51.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\App.xaml.cs",
+              "RelativeDocumentMoniker": "creatStudio\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\App.xaml.cs",
+              "RelativeToolTip": "creatStudio\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T22:48:00.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\App.xaml",
+              "RelativeDocumentMoniker": "creatStudio\\App.xaml",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\App.xaml",
+              "RelativeToolTip": "creatStudio\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T22:45:50.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\service\\AuthService.cs",
+              "RelativeDocumentMoniker": "creatStudio\\service\\AuthService.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\service\\AuthService.cs",
+              "RelativeToolTip": "creatStudio\\service\\AuthService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:15:51.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterScreen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\RegisterScreen.xaml.cs",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\RegisterScreen.xaml.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\RegisterScreen.xaml.cs",
+              "RelativeToolTip": "creatStudio\\screen\\RegisterScreen.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA4wCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T23:16:23.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegisterScreen.xaml",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\RegisterScreen.xaml",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\RegisterScreen.xaml",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\RegisterScreen.xaml",
+              "RelativeToolTip": "creatStudio\\screen\\RegisterScreen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T23:06:35.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainScreen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\MainScreen.xaml.cs",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\MainScreen.xaml.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\MainScreen.xaml.cs",
+              "RelativeToolTip": "creatStudio\\screen\\MainScreen.xaml.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAmwPwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T22:48:11.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginScreen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\LoginScreen.xaml.cs",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\LoginScreen.xaml.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\LoginScreen.xaml.cs",
+              "RelativeToolTip": "creatStudio\\screen\\LoginScreen.xaml.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAuwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T22:53:26.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginScreen.xaml",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\LoginScreen.xaml",
+              "RelativeDocumentMoniker": "creatStudio\\screen\\LoginScreen.xaml",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\screen\\LoginScreen.xaml",
+              "RelativeToolTip": "creatStudio\\screen\\LoginScreen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T23:08:39.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\models\\User.cs",
+              "RelativeDocumentMoniker": "creatStudio\\models\\User.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\models\\User.cs",
+              "RelativeToolTip": "creatStudio\\models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T21:57:59.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Studio.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\models\\Studio.cs",
+              "RelativeDocumentMoniker": "creatStudio\\models\\Studio.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\models\\Studio.cs",
+              "RelativeToolTip": "creatStudio\\models\\Studio.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T23:22:17.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\models\\Booking.cs",
+              "RelativeDocumentMoniker": "creatStudio\\models\\Booking.cs",
+              "ToolTip": "C:\\Users\\ungef\\Desktop\\blockchain\\creatStudio\\creatStudio\\models\\Booking.cs",
+              "RelativeToolTip": "creatStudio\\models\\Booking.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:46:54.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\ungef\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\ungef\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwCcAAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T22:46:39.525Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

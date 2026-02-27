@@ -1,0 +1,33 @@
+﻿<Window x:Class="creatStudio.screen.UserBookingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Мои бронирования" Height="500" Width="450"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+
+    <Grid Margin="10">
+        <ListBox x:Name="BookingsList">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderBrush="#DFE6E9"
+                            BorderThickness="1"
+                            CornerRadius="8"
+                            Padding="10"
+                            Margin="0,0,0,8">
+                        <StackPanel>
+                            <Expander Header="{Binding StudioName}" FontWeight="Bold">
+                                <StackPanel Margin="0,5,0,0">
+                                    <TextBlock Text="{Binding Date, StringFormat=Дата: {0}}"/>
+                                    <TextBlock Text="{Binding Time, StringFormat=Время: {0}}"/>
+                                    <TextBlock Text="{Binding Hours, StringFormat=Часы: {0}}"/>
+                                    <TextBlock Text="{Binding TotalPrice, StringFormat=Цена: {0} ₽}"/>
+                                    <TextBlock Text="{Binding Wishes, StringFormat=Пожелания: {0}}"/>
+                                    <TextBlock Text="{Binding ClientPhone, StringFormat=Телефон: {0}}"/>
+                                </StackPanel>
+                            </Expander>
+                        </StackPanel>
+                    </Border>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </Grid>
+</Window>
